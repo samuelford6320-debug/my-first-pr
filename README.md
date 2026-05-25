@@ -1,19 +1,19 @@
 # my-first-pr
 
-A smple demo project for learning the GitHub pull request workflow.
+A simple demo project for learning the GitHub pull request workflow.
 
-## Fetures
+## Features
 
 - Clean, minimal structure
-- Easy to understnad
-- Great for practcing git
+- Easy to understand
+- Great for practising git
 
-## Getting Stareted
+## Getting Started
 
-1. Clone the repositry
-2. Make your improvments
-3. Open a pull requst
+1. Clone the repository
+2. Make your improvements
+3. Open a pull request
 
-## Contribuing
+## Contributing
 
-Contributions are wellcome! Please open an issue or submit a pull request.
+Contributions are welcome! Please open an issue or submit a pull request.
